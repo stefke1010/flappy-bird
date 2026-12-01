@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Flappy Bird</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-wrapper">
+    <div class="hud">
+      <div class="score-box">
+        <span>Резултат</span>
+        <strong id="score">0</strong>
+      </div>
+      <div class="score-box">
+        <span>Рекорд</span>
+        <strong id="best-score">0</strong>
+      </div>
+    </div>
+
+    <div class="canvas-container">
+      <canvas id="gameCanvas" width="400" height="600"></canvas>
+      
+      <div id="overlay" class="overlay">
+        <h1 id="overlay-title">FLAPPY BIRD</h1>
+        <p id="overlay-desc">Притисни SPACE, кликни мишем или додирни екран за лет</p>
+        <button id="start-btn">Започни игру</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
